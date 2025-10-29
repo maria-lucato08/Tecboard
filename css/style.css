@@ -36,23 +36,41 @@
     color: var(--color-offwhite);
 }
 
-/* variables CSS */
+/* VARIÁVEIS CSS */
 :root{
-    --color-background: #0E1014;
+    --color-background-dark: #0E1014;
     --color-roxo-destaque: #9747FF;
-    --color-offwhite:#FFFFFF ;
+    --color-offwhite:#F5F5F5;
+    --color-background-light:#FFFFFF;
     --color-roxo-hover: #8233E8;
+    --color-grafite: #232323;
 }
 
-/* style desktop */
+/* STYLE DESKTOP */
 body{
-    background-color: var(--color-background);
+    background-color: var(--color-background-dark);
     color: var(--color-offwhite);
 }
 
-header img{
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
     margin: 75px 0 0 360px;
 }
+
+header button{
+    cursor: pointer;
+    background: none;
+    border: none;
+    margin: 70px 360px 0 0;
+    width: 40px;
+    height: 40px;
+}
+
 
 h1{
    font-size: 64px;
@@ -99,30 +117,53 @@ section img{
     height: 446px;
 }
 
-@media(max-width: 768px){
+/*DARK MODE TO LIGHT MODE */
+body.light-mode{
+    background-color: var(--color-background-light);
+}
 
-    header img{
-        margin: 65px 0 0 60px;
+body.light-mode p,
+body.light-mode h1{
+    color: var(--color-grafite);
+}
+
+/* STYLE TABLET */
+@media(max-width: 768px){
+    .logo{
+    margin: 65px 0 0 60px;
+    }
+
+    header button{
+        cursor: pointer;
+        background: none;
+        border: none;
+        margin: 60px 60px 0 0;
+        width: 40px;
+        height: 40px;
     }
 
     h1{
         margin: 72px auto 0;
     }
-
+    
     p{
         width: 648px;
     }
-
+    
     section img{
         width: 659.5px;
         height: 446px;
     }
 }
 
+/* STYLE MOBILE */
 @media(max-width: 376px){
+    .logo{
+        margin: 16px 0 0 32px;
+    }
 
-    header img{
-        margin: 32px 0 0 16px;
+    header button{
+        margin: 20px 17px 0 0;
     }
 
     h1{

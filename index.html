@@ -11,7 +11,10 @@
 </head>
 <body>
     <header>
-        <img src="img/logo-tecboard-branco.png" alt="Tecboard logo branca" width="200">
+        <img id="logo" class="logo" src="img/logo-tecboard-branco.png" alt="logo Tecboard branca" width="200">
+         <button id="theme-toggle">
+            <img id="icon-theme" class="img-light" src="go-light.svg"  alt="ativar lightmode"/>
+        </button> 
     </header>
     <main>
         <section>
@@ -22,5 +25,30 @@
         </section>
     </main>
     
+    <script> 
+        const alterarTema = document.getElementById('theme-toggle');
+        const iconeTema = document.getElementById('icon-theme');
+        const logo = document.getElementById('logo');
+    
+        alterarTema.addEventListener('click', () => {
+            document.body.classList.toggle('light-mode');
+            
+            if(document.body.classList.contains('light-mode')){
+                logo.src = 'img/logo-tecboard-preto.png';
+                logo.alt = 'logo Techboard preta'
+
+                iconeTema.src = 'go-dark.svg';
+                iconeTema.alt = 'ativar darkmode';
+                
+
+            } else {
+                iconeTema.src = 'go-light.svg';
+
+                logo.src = 'img/logo-tecboard-branco.png';
+                logo.alt = 'logo Techboard branca'
+            }
+        });
+    
+    </script>
 </body>
 </html>
