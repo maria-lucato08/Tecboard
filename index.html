@@ -4,6 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tecboard App - monitore suas aplicações em tempo real, para que elas nunca saim do ar sem você saber">
+    <meta name="og:title" content="Tecboard App">
+    <meta name="og:description" content="Monitore suas aplicações em tempo real, para que elas nunca saim do ar sem você saber">
+    <meta name="og:image" content="http://127.0.0.1:5501/img/celulares-sobrepostos-desktop.png">
+    <meta name="og:type" content="website">
+    <meta name="og:url" content="https://maria-lucato08.github.io/Tecboard/">
+
     <link rel="icon" href="favicon-tecboard-preto.svg" type="image/svg+xml"> <!--link é usado para  linkar arquivos/recursos ao site | rel = relação-->
     <link rel="stylesheet" href="./css/style.css">
     
@@ -13,17 +20,17 @@
 </head>
 <body>
     <header>
-        <img id="logo" class="logo" src="img/logo-tecboard-branco.png" alt="logo Tecboard branca" width="200">
+        <img id="logo" class="logo" src="img/logo-tecboard-branco.png" alt="logo do Tecboard na cor branca" width="200">
          <button id="theme-toggle">
-            <img id="icon-theme" class="img-light" src="go-light.svg"  alt="ativar lightmode"/>
+            <img id="icon-theme" class="img-light" src="go-light.svg"  alt="botao para ativar ativar lightmode"/>
         </button> 
     </header>
     <main>
         <section>
             <h1><span>Fique de olho</span><br> no que importa</h1>
             <p>Monitoramento em tempo real com alertas inteligentes para sua aplicação nunca sair do ar sem você saber.</p>
-            <a href="#">Testar versão demo</a>
-            <img src="img/celulares-sobrepostos-desktop.png" alt="celulares pretos sobrepostos com um sombreado roxo"></img>
+            <a href="#" title="Teste a versão demo do App Tecboard">Testar versão demo</a>  <!--  title é a descrição do link -->
+            <img src="img/celulares-sobrepostos-desktop.png" alt="Tela do App Tecboard em dois celulares pretos sobrepostos, com destaque para o hub de eventod de tecnologia."></img>
         </section>
     </main>
     
@@ -37,7 +44,7 @@
             
             if(document.body.classList.contains('light-mode')){
                 logo.src = 'img/logo-tecboard-preto.png';
-                logo.alt = 'logo Techboard preta'
+                logo.alt = 'logo do Tecboard na cor preta'
 
                 iconeTema.src = 'go-dark.svg';
                 iconeTema.alt = 'ativar darkmode';
@@ -47,7 +54,7 @@
                 iconeTema.src = 'go-light.svg';
 
                 logo.src = 'img/logo-tecboard-branco.png';
-                logo.alt = 'logo Techboard branca'
+                logo.alt = 'logo do Tecboard na cor branca'
             }
         });
     
